@@ -18,6 +18,7 @@ _HINT: We have no idea how fast the robot is going - Unless we account for the w
  - Publishes to topic /speed.<br>
 _HINT: Speed is measured in m/s_
 
+_In Summary: You are creating 2 nodes - One publishes value (of rpm) - Second node subscribes to the value of rpm and publishes calculated speed._
 
 ## Mini Project 2:
 
