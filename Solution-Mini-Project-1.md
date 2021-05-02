@@ -13,6 +13,10 @@ where <br>
 The speed must be returned in m/s, therefore the rpm must be converted to revolutions per seconds (rps): <br>
 $$rps = \\dfrac{60rps}{1rpm} \* rpm$$
 
+```math
+SE = \frac{\sigma}{\sqrt{n}}
+```
+
 Finally it is possible to calculate the speed of the robot in m/s: <br>
 *s**p**e**e**d* = *c**i**r**c**u**m**f**e**r**e**n**c**e*/*r**p**s*
 
