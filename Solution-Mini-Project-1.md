@@ -18,9 +18,10 @@ Finally it is possible to calculate the speed of the robot in m/s:
 # Results
 Results after publishing the topic /rpm and subscribing to the topic:
 
+|     |                    |    
 |:----|:------------------:|
-| rpm |    speed (m/s)     |   
+| rpm |    speed (m/s)     |     
 | 50  | 0.1803961406553514 |    
-| 100 | 0.3607922813107028 |    
-| 250 | 0.9019807032767571 |    
-
+| 100 | 0.3607922813107028 |  
+| 250 | 0.9019807032767571 |  
+|     |                    |     
