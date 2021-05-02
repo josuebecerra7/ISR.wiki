@@ -9,7 +9,15 @@ We have a mobile robot (A mars Rover for example)
 ### Tasks
 #### First item:
  - Create publisher node - Publishes to the topic ("/rpm").
- - Rpm is a constant value of your choice which represents the sensor value.
+ - Rpm is a constant value of your choice which represents the sensor value.<br>
+_HINT: We have no idea how fast the robot is going - Unless we account for the wheel size_
+
+#### Second Item:
+ - This second node Subscribes to the /rpm topic.
+ - Calculates speed of robot based on wheel size.
+ - Publishes to topic /speed.<br>
+_HINT: Speed is measured in m/s_
+
 
 ## Mini Project 2:
 
