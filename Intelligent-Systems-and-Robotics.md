@@ -35,8 +35,8 @@ _In Summary: You are creating 2 nodes - One publishes value (of rpm) - Second no
 ## Solution
 For solution check [Solution Mini Project 1](https://github.com/josuebecerra7/ISR/wiki/Solution-Mini-Project-1)
 
-# Mini Project 2: ROS Launch File Build
-Create a Launch File for Project 1
+# Mini Project 1.2: ROS Launch File Build
+Create a Launch File for Project 1.
 
 ## Solution
 For solution check [Solution Mini Project 2](https://github.com/josuebecerra7/ISR/wiki/Solution-Mini-Project-2)
@@ -64,5 +64,9 @@ As an additional challenge once, the client has received the response. It will g
 
 
 # Mini Project 4: ROS Actions
+## Scenario
+* We have a robot that we want to travel to a certain point.
+* We want updates about how far away it is from the point.
+*  We want feedback about how long it took to travel to the point ( By setting a threshold distance).
 
 
