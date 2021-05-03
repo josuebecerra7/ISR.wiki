@@ -35,4 +35,7 @@ Results after publishing the topic /rpm and subscribing to the topic:
 |     |                    |     
 
 # Codes
-The files for this mini-project are
+The files for this mini-project are found in:
+```
+ISR/catkin_ws/src/project_1/scripts
+```
