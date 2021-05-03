@@ -20,6 +20,9 @@ _HINT: Speed is measured in m/s_
 
 _In Summary: You are creating 2 nodes - One publishes value (of rpm) - Second node subscribes to the value of rpm and publishes calculated speed._
 
+### Solution
+For solution check [Solution Mini Project 1](https://github.com/josuebecerra7/ISR/wiki/Solution-Mini-Project-1)
+
 ## Mini Project 2:
 
 ## Mini Project 3:
