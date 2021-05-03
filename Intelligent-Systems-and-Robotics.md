@@ -23,9 +23,14 @@ _In Summary: You are creating 2 nodes - One publishes value (of rpm) - Second no
 ### Solution
 For solution check [Solution Mini Project 1](https://github.com/josuebecerra7/ISR/wiki/Solution-Mini-Project-1)
 
-## Mini Project 2:
+## Mini Project 2: ROS Launch File Build
 
-## Mini Project 3:
+
+
+## Mini Project 3: ROS Service
+file:///home/jbr/Pictures/p3.png
+
+You will make two nodes.
 
 ## Structure
 
