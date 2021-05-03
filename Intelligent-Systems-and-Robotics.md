@@ -36,7 +36,10 @@ _In Summary: You are creating 2 nodes - One publishes value (of rpm) - Second no
 For solution check [Solution Mini Project 1](https://github.com/josuebecerra7/ISR/wiki/Solution-Mini-Project-1)
 
 # Mini Project 2: ROS Launch File Build
-Create a Launch File for [Project 1]
+Create a Launch File for Project 1
+
+## Solution
+For solution check [Solution Mini Project 2](https://github.com/josuebecerra7/ISR/wiki/Solution-Mini-Project-2)
 
 
 # Mini Project 3: ROS Service
@@ -48,12 +51,12 @@ You will make two nodes.
 Since we do not have a real robot and have not learned about making robots work in simulation, we are just going to have some pre taken images which are named by an angle and return one of these images based off the request.
 * These images are made available to you in the resources folder.It may be helpful to spend some time thinking about what message types would be ideal for our request and response in this project.
 
-## REVIEW OF INSTRUCTIONS:
+## Review of Instructions
 In this project, you will be creating a service client node and a service server node.
 * The service client will make a request to the server for our robot to turn the camera the desired angle, and our request server will process the request and issue a response,which should be the image at that angle.
 * This image will be chosen from a selection of pre taken images which you can download from the resources section.<br>
 As an additional challenge once, the client has received the response. It will go ahead and display the image in an image display window so, the user can see the image that came in.
-## TIPS:
+## Tips
 * One of the easiest ways to implement this is using the OpenCV library which comes installed with your Python3 on Ubuntu 20.
 * You can utilize the CV2 and CV Bridge functionalities such as converting an image message to a CV2 image andusingCV2 to create a display window for your image.
 * Save your images folder in your scripts folder within your package.
