@@ -1,5 +1,5 @@
+![Rover Wheels](https://mars.nasa.gov//imgs/mars2020/rover/Mars2020_callouts_legs_and_wheels.gif)
 # Speed Calculation 
-
 The first item will publish the Revolutions per minute (rpm) so the
 second item will be able to calculate the speed of the robot.\
 After knowing the diameter of the wheels, it is
@@ -11,8 +11,6 @@ where <br>
 ```
             r = 0.2625 m
 ```
-
-![Rover Wheels](https://mars.nasa.gov//imgs/mars2020/rover/Mars2020_callouts_legs_and_wheels.gif)
    
 The speed must be returned in m/s, therefore the rpm must be converted to revolutions per seconds (rps): <br>
 
