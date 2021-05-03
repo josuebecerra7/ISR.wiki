@@ -8,7 +8,7 @@ then the python scrips should have permission to be executed:
 cd catkin_ws/src/project_1/scripts
 chmod +X *.py
 ```
-Create speed_sim_launch.launch
+Create file rpm_sim.launch
 ```
 <launch>
 <param name="wheel_radius" type="double" value="0.3" />
@@ -16,4 +16,8 @@ Create speed_sim_launch.launch
 <node name="rover_sub_node" pkg="project_1" type="item2.py" />
 <node name="speed_sub_node" pkg="project_1" type="item3.py" />
 </launch>
+```
+Launch file
+```
+roslaunch project_1 rpm.launch
 ```
