@@ -28,9 +28,12 @@ For solution check [Solution Mini Project 1](https://github.com/josuebecerra7/IS
 
 
 ## Mini Project 3: ROS Service
-file:///home/jbr/Pictures/p3.png
-
+![project3](https://github.com/josuebecerra7/ISR/blob/main/p3.png)
 You will make two nodes.
+* One Node which acts like a client which sends the request of an angle to turn the camera.
+* Another node, which takes in the request and sends back a response which will be an image that the robot takes after moving the camera to the angle specified.
 
+Since we do not have a real robot and have not learned about making robots work in simulation, we are just going to have some pre-taken images which are named by an angle and return one of these images based off the request.
+* These images are made available to you in the resources folder.It may be helpful to spend some time thinking about what message types would be ideal for our request and response in this project
 ## Structure
 
