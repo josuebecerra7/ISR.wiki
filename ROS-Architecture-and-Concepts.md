@@ -88,8 +88,16 @@ finally launch nodes using the launch file:
 ```
 roslaunch package_name example.launch
 ```
+# Messages
+Nodes communicate with each other by publishing messages to topics. A message is a simple data structure, comprising typed fields. Standard primitive types (integer, floating point, boolean, etc.) are supported, as are arrays of primitive types. Messages can include arbitrarily nested structures and arrays (much like C structs). 
 
 # Service
+Like topics, services have an associated service type that is the package resource name of the .srv file. As with other ROS filesystem-based types, the service type is the package name + the name of the .srv file. For example, my_srvs/srv/PolledImage.srv has the service type my_srvs/PolledImage. 
+
+The first step to create a service is to create a folder named "srv" inside the package folder:
+```
+mkdir srv
+```
 
 # Bag
 
