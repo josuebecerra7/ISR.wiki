@@ -52,10 +52,42 @@ Then the parameters can be set within the file, and finally it can be loaded:
 rosparam load param.yaml
 ```
 
-
 # Topic
 Topics are named buses over which nodes exchange messages. Topics have anonymous publish/subscribe semantics, which decouples the production of information from its consumption. In general, nodes are not aware of who they are communicating with. 
 ## Topic tools
+Show topic list:
+```
+rostopic list
+```
+Print topic values:
+```
+rostopic echo /topic_name
+```
+
+# Launch File
+roslaunch is a tool for easily launching multiple ROS nodes locally and remotely via SSH, as well as setting parameters on the Parameter Server. It includes options to automatically respawn processes that have already died. roslaunch takes in one or more XML configuration files (with the .launch extension) that specify the parameters to set and nodes to launch, as well as the machines that they should be run on.
+
+To use a launch file, the first step is to make executable the python scripts
+```
+chmod +x *py
+```
+Then create the launch file example.launch i.e:
+```
+<launch>
+<param name="wheel_radius" type="double" value="0.3" />
+<node name="rover_pub_node" pkg="project_1" type="item1.py" />
+<node name="rover_sub_node" pkg="project_1" type="item2.py" />
+<node name="speed_sub_node" pkg="project_1" type="item3.py" />
+</launch>
+```
+then source your workspace:
+```
+source catkin_ws/devel/setup.bash
+```
+finally launch nodes using the launch file:
+```
+roslaunch package_name example.launch
+```
 
 # Service
 
