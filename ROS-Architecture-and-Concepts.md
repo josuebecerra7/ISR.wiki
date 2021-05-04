@@ -1,4 +1,10 @@
+
 This page provides a brief explanation of the ROS concepts used in this project and some of the usage commands.
+
+![nodes](https://miro.medium.com/proxy/0*n7FfmKCTMjXgD7_V.gif)
+
+ROS interaction between nodes, services and topics, taken from [Medium ROS Architecture.](https://medium.com/software-architecture-foundations/robot-operating-system-2-ros-2-architecture-731ef1867776)
+
 # Package
 Software in ROS is organized in packages. A package might contain ROS nodes, a ROS-independent library, a dataset, configuration files, a third-party piece of software, or anything else that logically constitutes a useful module. <br>
 To create a package, go into the src folder:
@@ -19,8 +25,24 @@ mkdir scripts
 ```
 there you can create python or c++ files.
 
-# Parameter
- 
+# Parameter Server 
+A parameter server is a shared, multi-variate dictionary that is accessible via network APIs. Nodes use this server to store and retrieve parameters at runtime. 
+Parameters are named using the normal ROS naming convention. This means that ROS parameters have a hierarchy that matches the namespaces used for topics and nodes. 
+
+## Parameter commands
+To list the parameters:
+```
+rosparam list
+```
+To get parameter value:
+```
+rosparam get /name_of_parameter
+```
+To set parameter value:
+```
+rosparam set /name_of_parameter
+```
+
 # Topic
 
 # Service
