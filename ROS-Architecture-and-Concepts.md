@@ -118,7 +118,7 @@ mkdir srv
 Create "file.srv" 
 ```
 int32 input
-—
+---
 string output
 ```
 The three dashes mark the end of the input(s) and the beginning of the output(s).
