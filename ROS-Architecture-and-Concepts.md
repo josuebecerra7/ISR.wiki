@@ -98,8 +98,35 @@ The first step to create a service is to create a folder named "srv" inside the 
 ```
 mkdir srv
 ```
+Create "file.srv" 
+```
+int32 input
+—
+string output
+```
+The three dashes mark the end of the input(s) and the beginning of the output(s).
+Then it is necessary to modify the package.xml file, un-commenting the necessary packages for the service.
+
+Also it is necessary to add the add_service_files and generate_messages to the CMakeLists.txt
+
+Finally source and catkin_make the workspace and show the services
+```
+rossrv list
+```
+Run the service:
+```
+rosservice call /service_name argument
+```
 
 # Bag
+A bag is a file format in ROS for storing ROS message data. Bags -- so named because of their .bag extension -- have an important role in ROS, and a variety of tools have been written to allow you to store, process, analyze, and visualize them. 
+
+## Bag tools
+Command to record a bag file with the content of the selected topics:
+```
+rosbag record topic-name
+```
+For more commands see [Rosbag commands](http://wiki.ros.org/rosbag/Commandline).
 
 # More Information
 [ROS Official wiki](http://wiki.ros.org/ROS/Concepts)
