@@ -36,7 +36,7 @@ _In Summary: You are creating 2 nodes - One publishes value (of rpm) - Second no
 For solution check [Solution Mini Project 1](https://github.com/josuebecerra7/ISR/wiki/Solution-Mini-Project-1)
 
 # Mini Project 1.2: ROS Launch File Build
-Create a Launch File for Project 1.
+Create a [Launch File](https://github.com/josuebecerra7/ISR/wiki/ROS-Architecture-and-Concepts#launch-file) for Project 1.
 
 ## Solution
 For solution check [Solution Mini Project 2](https://github.com/josuebecerra7/ISR/wiki/Solution-Mini-Project-2)
