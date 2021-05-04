@@ -15,7 +15,7 @@ And run the catkin_create_pkg command, followed by the arguments you want to inc
 ```
 catkin_create_pkg name_of_package rospy roscpp std_msgs
 ```
-The next step is to create a node
+The next step is to create a [node](#Nodes).
 
 # Nodes
 A node is a process that performs computation. Nodes are combined together into a graph and communicate with one another using streaming topics, services, and the Parameter Server. <br>
@@ -29,7 +29,7 @@ there you can create python or c++ files.
 A parameter server is a shared, multi-variate dictionary that is accessible via network APIs. Nodes use this server to store and retrieve parameters at runtime. 
 Parameters are named using the normal ROS naming convention. This means that ROS parameters have a hierarchy that matches the namespaces used for topics and nodes. 
 
-## Parameter commands
+## Parameter tools
 To list the parameters:
 ```
 rosparam list
@@ -42,8 +42,20 @@ To set parameter value:
 ```
 rosparam set /name_of_parameter
 ```
+### Parameter file
+All parameters can be load from a file, the first step is to create the file:
+```
+rosparam dump param.yaml
+```
+Then the parameters can be set within the file, and finally it can be loaded:
+```
+rosparam load param.yaml
+```
+
 
 # Topic
+Topics are named buses over which nodes exchange messages. Topics have anonymous publish/subscribe semantics, which decouples the production of information from its consumption. In general, nodes are not aware of who they are communicating with. 
+## Topic tools
 
 # Service
 
