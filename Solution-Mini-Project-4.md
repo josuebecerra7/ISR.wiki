@@ -12,3 +12,11 @@ float32 elapsed_time
 #feedback
 float32 distance_to_point
 ```
+
+Add dependencies to package.xml:
+```
+  <build_depend>actionlib</build_depend>
+  <build_depend>actionlib_msgs</build_depend>
+  <exec_depend>actionlib</exec_depend>
+  <exec_depend>actionlib_msgs</exec_depend>
+```
