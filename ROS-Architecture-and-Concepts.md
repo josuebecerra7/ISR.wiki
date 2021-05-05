@@ -18,6 +18,7 @@ ROS interaction between nodes, services and topics, taken from [Medium ROS Archi
 - [Service](#service)
 - [Bag](#bag)
   * [Bag tools](#bag-tools)
+- [Actions](#actions)
 - [More Information](#more-information)
 
 ***
