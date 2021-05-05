@@ -1,16 +1,6 @@
 This repository contains 3 mini projects using [ROS](http://wiki.ros.org/) from the Intelligent Systems and Robotics module from [Leeds Beckett University](https://en.wikipedia.org/wiki/Leeds_Beckett_University).
 # Table of contents:
-- [Mini Project 1: ROS Publishers and Subscribers](#mini-project-1--ros-publishers-and-subscribers)
-  * [Scenario](#scenario)
-  * [Tasks](#tasks)
-    + [First item:](#first-item-)
-    + [Second Item:](#second-item-)
-  * [Solution](#solution)
-- [Mini Project 2: ROS Launch File Build](#mini-project-2--ros-launch-file-build)
-- [Mini Project 3: ROS Service](#mini-project-3--ros-service)
-  * [REVIEW OF INSTRUCTIONS:](#review-of-instructions-)
-  * [TIPS:](#tips-)
-- [Mini Project 4: ROS Actions](#mini-project-4--ros-actions)
+
 
 # Mini Project 1: ROS Publishers and Subscribers
 ## Scenario
