@@ -147,6 +147,7 @@ For more commands see [Rosbag commands](http://wiki.ros.org/rosbag/Commandline).
 
 # Actions
 An action in ROS is an asynchronous call to another node function.
+![action_diagram](http://wiki.ros.org/actionlib?action=AttachFile&do=get&target=client_server_interaction.png)
 
 To create an action the first step is to create a folder within the package folder
 ```
