@@ -35,7 +35,7 @@ _In Summary: You are creating 2 nodes - One publishes value (of rpm) - Second no
 ## Solution
 For solution check [Solution Mini Project 1](https://github.com/josuebecerra7/ISR/wiki/Solution-Mini-Project-1)
 
-# Mini Project 2: ROS Launch File Build
+# Mini Project 1.2: ROS Launch File Build
 Create a [Launch File](https://github.com/josuebecerra7/ISR/wiki/ROS-Architecture-and-Concepts#launch-file) for Project 1.
 
 ## Solution
@@ -67,6 +67,14 @@ As an additional challenge once, the client has received the response. It will g
 ## Scenario
 * We have a robot that we want to travel to a certain point.
 * We want updates about how far away it is from the point.
-*  We want feedback about how long it took to travel to the point ( By setting a threshold distance).
+* We want feedback about how long it took to travel to the point ( By setting a threshold distance).
+
+## Build Actions
+Actions are made of 3 Attributes: Where Service files have a request and response. <br>
+Actions on the other hand have:
+* A Goal – In this case, a Point.
+* Feedback – in this case the Distance to cover.
+* Result – Referring to the Duration of Travel.
+
 
 
