@@ -163,6 +163,14 @@ float32 feedback
 ```
 The order of the parameters is goal, result and feedback.
 
+The next step is to add the dependencies in the package.xml file:
+```
+  <build_depend>actionlib</build_depend>
+  <build_depend>actionlib_msgs</build_depend>
+  <exec_depend>actionlib</exec_depend>
+  <exec_depend>actionlib_msgs</exec_depend>
+```
+
 
 # More Information
 [ROS Official wiki](http://wiki.ros.org/ROS/Concepts)
