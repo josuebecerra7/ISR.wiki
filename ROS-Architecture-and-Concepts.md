@@ -145,5 +145,23 @@ rosbag record topic-name
 ```
 For more commands see [Rosbag commands](http://wiki.ros.org/rosbag/Commandline).
 
+# Actions
+An action in ROS is an asynchronous call to another node function.
+
+To create an action the first step is to create a folder within the package folder
+```
+mkdir action
+```
+Then create the file action_file.action, for example:
+```
+geometry_msgs/Point point 
+---
+float32 result
+---
+float32 feedback
+```
+The order of the parameters is goal, result and feedback.
+
+
 # More Information
 [ROS Official wiki](http://wiki.ros.org/ROS/Concepts)
