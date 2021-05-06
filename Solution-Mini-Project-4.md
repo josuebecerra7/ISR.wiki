@@ -20,3 +20,29 @@ Add dependencies to package.xml:
   <exec_depend>actionlib</exec_depend>
   <exec_depend>actionlib_msgs</exec_depend>
 ```
+Add dependencies to CMakeLists.txt:
+```
+find_package(catkin REQUIRED COMPONENTS
+  roscpp
+  rospy
+  std_msgs
+  geometry_msgs
+  message_generation
+  genmsg
+  actionlib
+  actionlib_msgs
+  )
+## Generate actions in the 'action' folder
+ add_action_files(
+   FILES
+   Navigate2D.action
+ )
+
+## Generate added messages and services with any dependencies listed here
+ generate_messages(
+   DEPENDENCIES
+   std_msgs
+   geometry_msgs
+   actionlib_msgs
+ )
+```
