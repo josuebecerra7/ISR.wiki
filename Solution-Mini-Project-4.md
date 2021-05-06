@@ -46,3 +46,24 @@ find_package(catkin REQUIRED COMPONENTS
    actionlib_msgs
  )
 ```
+Then we can source and rebuilt the project:
+```
+source source catkin_ws/devel/setup.bash
+catkin_make
+```
+And finally we can run the client and service:
+```
+rosrun project_4  action_service.py 
+```
+In a new terminal:
+```
+rosrun project_4  action_client.py 
+```
+Then you can set the coordinates, once again in a new terminal:
+```
+rosrun project_4  action_client.py 
+```
+Then the server will calculate the distance and respond if the goal was reached or not.
+
+
+
