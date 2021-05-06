@@ -156,7 +156,7 @@ mkdir action
 ```
 Then create the file action_file.action, for example:
 ```
-geometry_msgs/Point point 
+uint32 goal 
 ---
 float32 result
 ---
@@ -164,14 +164,37 @@ float32 feedback
 ```
 The order of the parameters is goal, result and feedback.
 
-The next step is to add the dependencies in the package.xml file:
+The next step is to add the dependencies to the package.xml file:
 ```
   <build_depend>actionlib</build_depend>
   <build_depend>actionlib_msgs</build_depend>
   <exec_depend>actionlib</exec_depend>
   <exec_depend>actionlib_msgs</exec_depend>
 ```
+Then add the dependencies to the CMakeLists.txt file:
+```
+find_package(catkin REQUIRED COMPONENTS
+  roscpp
+  rospy
+  std_msgs
+  message_generation
+  genmsg
+  actionlib
+  actionlib_msgs
+  )
+## Generate actions in the 'action' folder
+ add_action_files(
+   FILES
+   Navigate2D.action
+ )
 
+## Generate added messages and services with any dependencies listed here
+ generate_messages(
+   DEPENDENCIES
+   std_msgs
+   actionlib_msgs
+ )
+```
 
 # More Information
 [ROS Official wiki](http://wiki.ros.org/ROS/Concepts)
